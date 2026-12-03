@@ -55,6 +55,7 @@
             "programmer_type": "linux_spi:dev=",
             "programmer": "/run/devmap/flashes/MCB_SPI_MASTER_1_DEVICE_1",
             "chip": [
+              "N25Q128..3E",
               "W25Q128.V..M",
               "MX25L12805D"
             ]
@@ -67,6 +68,7 @@
           "programmer_type": "linux_spi:dev=",
           "programmer": "/run/devmap/flashes/MCB_SPI_MASTER_1_DEVICE_1",
           "chip": [
+            "N25Q128..3E",
             "W25Q128.V..M",
             "MX25L12805D"
           ]
@@ -78,6 +80,7 @@
           "programmer_type": "linux_spi:dev=",
           "programmer": "/run/devmap/flashes/MCB_SPI_MASTER_1_DEVICE_1",
           "chip": [
+            "N25Q128..3E",
             "W25Q128.V..M",
             "MX25L12805D"
           ]
@@ -107,6 +110,7 @@
             "programmer_type": "linux_spi:dev=",
             "programmer": "/run/devmap/flashes/MCB_SPI_MASTER_2_DEVICE_1",
             "chip": [
+              "N25Q128..3E",
               "W25Q128.V..M",
               "MX25L12805D"
             ]
@@ -128,6 +132,7 @@
           "programmer_type": "linux_spi:dev=",
           "programmer": "/run/devmap/flashes/MCB_SPI_MASTER_2_DEVICE_1",
           "chip": [
+            "N25Q128..3E",
             "W25Q128.V..M",
             "MX25L12805D"
           ]
@@ -139,6 +144,7 @@
           "programmer_type": "linux_spi:dev=",
           "programmer": "/run/devmap/flashes/MCB_SPI_MASTER_2_DEVICE_1",
           "chip": [
+            "N25Q128..3E",
             "W25Q128.V..M",
             "MX25L12805D"
           ]
@@ -168,6 +174,7 @@
             "programmer_type": "linux_spi:dev=",
             "programmer": "/run/devmap/flashes/MCB_SPI_MASTER_3_DEVICE_1",
             "chip": [
+              "N25Q128..3E",
               "W25Q128.V..M",
               "MX25L12805D"
             ]
@@ -179,7 +186,7 @@
           "commandType": "gpioget",
           "gpiogetArgs": {
             "gpioChip": "fboss_iob_pci.gpiochip.*",
-            "gpioChipPin": "9"
+            "gpioChipPin": "10"
           }
         }
       ],
@@ -189,6 +196,7 @@
           "programmer_type": "linux_spi:dev=",
           "programmer": "/run/devmap/flashes/MCB_SPI_MASTER_3_DEVICE_1",
           "chip": [
+            "N25Q128..3E",
             "W25Q128.V..M",
             "MX25L12805D"
           ]
@@ -200,6 +208,7 @@
           "programmer_type": "linux_spi:dev=",
           "programmer": "/run/devmap/flashes/MCB_SPI_MASTER_3_DEVICE_1",
           "chip": [
+            "N25Q128..3E",
             "W25Q128.V..M",
             "MX25L12805D"
           ]

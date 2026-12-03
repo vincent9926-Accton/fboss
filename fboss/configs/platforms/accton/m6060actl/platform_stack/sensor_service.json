@@ -11,8 +11,8 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 60,
-            "maxAlarmVal": 53,
-            "minAlarmVal": 45,
+            "maxAlarmVal": 57,
+            "minAlarmVal": 41,
             "lowerCriticalVal": 40
           },
           "compute": "@/1000"
@@ -66,8 +66,8 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 60,
-            "maxAlarmVal": 53,
-            "minAlarmVal": 45,
+            "maxAlarmVal": 57,
+            "minAlarmVal": 41,
             "lowerCriticalVal": 40
           },
           "compute": "@/1000"
@@ -121,8 +121,8 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 60,
-            "maxAlarmVal": 53,
-            "minAlarmVal": 45,
+            "maxAlarmVal": 57,
+            "minAlarmVal": 41,
             "lowerCriticalVal": 40
           },
           "compute": "@/1000"
@@ -197,10 +197,10 @@
           "sysfsPath": "/run/devmap/sensors/MCB_FAN1_CURR_SENSOR/in1_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 57,
-            "maxAlarmVal": 53,
-            "minAlarmVal": 45,
-            "lowerCriticalVal": 41
+            "upperCriticalVal": 60,
+            "maxAlarmVal": 57,
+            "minAlarmVal": 41,
+            "lowerCriticalVal": 40
           },
           "compute": "@/1000"
         },
@@ -226,10 +226,10 @@
           "sysfsPath": "/run/devmap/sensors/MCB_FAN2_CURR_SENSOR/in1_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 57,
-            "maxAlarmVal": 53,
-            "minAlarmVal": 45,
-            "lowerCriticalVal": 41
+            "upperCriticalVal": 60,
+            "maxAlarmVal": 57,
+            "minAlarmVal": 41,
+            "lowerCriticalVal": 40
           },
           "compute": "@/1000"
         },
@@ -255,10 +255,10 @@
           "sysfsPath": "/run/devmap/sensors/MCB_FAN3_CURR_SENSOR/in1_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 57,
-            "maxAlarmVal": 53,
-            "minAlarmVal": 45,
-            "lowerCriticalVal": 41
+            "upperCriticalVal": 60,
+            "maxAlarmVal": 57,
+            "minAlarmVal": 41,
+            "lowerCriticalVal": 40
           },
           "compute": "@/1000"
         },
@@ -284,10 +284,10 @@
           "sysfsPath": "/run/devmap/sensors/MCB_FAN4_CURR_SENSOR/in1_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 57,
-            "maxAlarmVal": 53,
-            "minAlarmVal": 45,
-            "lowerCriticalVal": 41
+            "upperCriticalVal": 60,
+            "maxAlarmVal": 57,
+            "minAlarmVal": 41,
+            "lowerCriticalVal": 40
           },
           "compute": "@/1000"
         },
@@ -518,8 +518,8 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 2.75,
-            "maxAlarmVal": 2.625,
-            "minAlarmVal": 2.375,
+            "maxAlarmVal": 2.66,
+            "minAlarmVal": 2.35,
             "lowerCriticalVal": 2.25
           },
           "compute": "2*@/1000"
@@ -530,8 +530,8 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 1.21,
-            "maxAlarmVal": 1.155,
-            "minAlarmVal": 1.045,
+            "maxAlarmVal": 1.17,
+            "minAlarmVal": 1.03,
             "lowerCriticalVal": 0.99
           },
           "compute": "@/1000"
@@ -566,9 +566,9 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 5.5,
-            "maxAlarmVal": 5.25,
-            "minAlarmVal": 4.75,
-            "lowerCriticalVal": 4.5
+            "maxAlarmVal": 5.34,
+            "minAlarmVal": 4.39,
+            "lowerCriticalVal": 4.34
           },
           "compute": "5.7*@/1000"
         },
@@ -577,10 +577,10 @@
           "sysfsPath": "/run/devmap/sensors/MCB_VMON2/in0_input",
           "type": 1,
           "thresholds": {
-            "upperCriticalVal": 1.05,
-            "maxAlarmVal": 1.03,
-            "minAlarmVal": 0.97,
-            "lowerCriticalVal": 0.95
+            "upperCriticalVal": 1.07,
+            "maxAlarmVal": 1.06,
+            "minAlarmVal": 0.93,
+            "lowerCriticalVal": 0.92
           },
           "compute": "@/1000"
         },
@@ -590,8 +590,8 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 3.63,
-            "maxAlarmVal": 3.465,
-            "minAlarmVal": 3.135,
+            "maxAlarmVal": 3.53,
+            "minAlarmVal": 3.07,
             "lowerCriticalVal": 2.97
           },
           "compute": "(5/3)*@/1000"
@@ -626,8 +626,8 @@
           "type": 1,
           "thresholds": {
             "upperCriticalVal": 1.32,
-            "maxAlarmVal": 1.23,
-            "minAlarmVal": 1.17,
+            "maxAlarmVal": 1.26,
+            "minAlarmVal": 1.15,
             "lowerCriticalVal": 1.08
           },
           "compute": "@/1000"
@@ -1240,8 +1240,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_VMON1/temp1_input",
           "type": 3,
           "thresholds": {
-            "upperCriticalVal": 75,
-            "maxAlarmVal": 70,
+            "upperCriticalVal": 85,
+            "maxAlarmVal": 80,
             "minAlarmVal": 0
           },
           "compute": "@/1000"
@@ -1311,8 +1311,8 @@
           "sysfsPath": "/run/devmap/sensors/SMB_VMON2/temp1_input",
           "type": 3,
           "thresholds": {
-            "upperCriticalVal": 75,
-            "maxAlarmVal": 70,
+            "upperCriticalVal": 85,
+            "maxAlarmVal": 80,
             "minAlarmVal": 0
           },
           "compute": "@/1000"
@@ -1371,8 +1371,8 @@
           "thresholds": {
             "upperCriticalVal": 0.80625,
             "maxAlarmVal": 0.75,
-            "minAlarmVal": 0.63,
-            "lowerCriticalVal": 0.5985
+            "minAlarmVal": 0.62,
+            "lowerCriticalVal": 0.589
           },
           "compute": "@/1000"
         },
@@ -1383,8 +1383,8 @@
           "thresholds": {
             "upperCriticalVal": 0.80625,
             "maxAlarmVal": 0.75,
-            "minAlarmVal": 0.63,
-            "lowerCriticalVal": 0.5985
+            "minAlarmVal": 0.62,
+            "lowerCriticalVal": 0.589
           },
           "compute": "@/1000"
         },
@@ -1441,8 +1441,8 @@
           "thresholds": {
             "upperCriticalVal": 0.80625,
             "maxAlarmVal": 0.75,
-            "minAlarmVal": 0.63,
-            "lowerCriticalVal": 0.5985
+            "minAlarmVal": 0.62,
+            "lowerCriticalVal": 0.589
           },
           "compute": "@/1000"
         },
@@ -1453,8 +1453,8 @@
           "thresholds": {
             "upperCriticalVal": 0.80625,
             "maxAlarmVal": 0.75,
-            "minAlarmVal": 0.63,
-            "lowerCriticalVal": 0.5985
+            "minAlarmVal": 0.62,
+            "lowerCriticalVal": 0.589
           },
           "compute": "@/1000"
         },
@@ -1651,8 +1651,8 @@
           "thresholds": {
             "upperCriticalVal": 0.735,
             "maxAlarmVal": 0.7,
-            "minAlarmVal": 0.6,
-            "lowerCriticalVal": 0.57
+            "minAlarmVal": 0.55,
+            "lowerCriticalVal": 0.5225
           },
           "compute": "@/1000"
         },
@@ -1663,8 +1663,8 @@
           "thresholds": {
             "upperCriticalVal": 0.735,
             "maxAlarmVal": 0.7,
-            "minAlarmVal": 0.6,
-            "lowerCriticalVal": 0.57
+            "minAlarmVal": 0.55,
+            "lowerCriticalVal": 0.5225
           },
           "compute": "@/1000"
         },
@@ -1721,8 +1721,8 @@
           "thresholds": {
             "upperCriticalVal": 0.735,
             "maxAlarmVal": 0.7,
-            "minAlarmVal": 0.6,
-            "lowerCriticalVal": 0.57
+            "minAlarmVal": 0.55,
+            "lowerCriticalVal": 0.5225
           },
           "compute": "@/1000"
         },
@@ -1733,8 +1733,8 @@
           "thresholds": {
             "upperCriticalVal": 0.735,
             "maxAlarmVal": 0.7,
-            "minAlarmVal": 0.6,
-            "lowerCriticalVal": 0.57
+            "minAlarmVal": 0.55,
+            "lowerCriticalVal": 0.5225
           },
           "compute": "@/1000"
         },
@@ -1913,6 +1913,12 @@
           "compute": "@/1000"
         },
         {
+          "name": "SMB_U300_P3V3_OSFP_33_64_POUT",
+          "sysfsPath": "/run/devmap/sensors/SMB_VR10/power3_input",
+          "type": 0,
+          "compute": "3*@/1000000"
+        },
+        {
           "name": "SMB_U300_P3V3_OSFP_33_64_VOUT",
           "sysfsPath": "/run/devmap/sensors/SMB_VR10/in2_input",
           "type": 1,
@@ -1925,12 +1931,18 @@
           "compute": "3*@/1000"
         },
         {
+          "name": "SMB_U300_P3V3_OSFP_33_64_IOUT",
+          "sysfsPath": "/run/devmap/sensors/SMB_VR10/curr3_input",
+          "type": 2,
+          "compute": "3*@/1000"
+        },
+        {
           "name": "SMB_U300_OSFP_P3V3_33_64_TEMP",
           "sysfsPath": "/run/devmap/sensors/SMB_VR10/temp1_input",
           "type": 3,
           "thresholds": {
-            "upperCriticalVal": 115,
-            "maxAlarmVal": 110,
+            "upperCriticalVal": 125,
+            "maxAlarmVal": 120,
             "minAlarmVal": 0
           },
           "compute": "@/1000"
@@ -1954,8 +1966,8 @@
           "thresholds": {
             "upperCriticalVal": 0.80625,
             "maxAlarmVal": 0.75,
-            "minAlarmVal": 0.63,
-            "lowerCriticalVal": 0.5985
+            "minAlarmVal": 0.62,
+            "lowerCriticalVal": 0.589
           },
           "compute": "@/1000"
         },
@@ -1966,8 +1978,8 @@
           "thresholds": {
             "upperCriticalVal": 0.80625,
             "maxAlarmVal": 0.75,
-            "minAlarmVal": 0.63,
-            "lowerCriticalVal": 0.5985
+            "minAlarmVal": 0.62,
+            "lowerCriticalVal": 0.589
           },
           "compute": "@/1000"
         },
@@ -2024,8 +2036,8 @@
           "thresholds": {
             "upperCriticalVal": 0.80625,
             "maxAlarmVal": 0.75,
-            "minAlarmVal": 0.63,
-            "lowerCriticalVal": 0.5985
+            "minAlarmVal": 0.62,
+            "lowerCriticalVal": 0.589
           },
           "compute": "@/1000"
         },
@@ -2036,8 +2048,8 @@
           "thresholds": {
             "upperCriticalVal": 0.80625,
             "maxAlarmVal": 0.75,
-            "minAlarmVal": 0.63,
-            "lowerCriticalVal": 0.5985
+            "minAlarmVal": 0.62,
+            "lowerCriticalVal": 0.589
           },
           "compute": "@/1000"
         },
@@ -2234,8 +2246,8 @@
           "thresholds": {
             "upperCriticalVal": 0.735,
             "maxAlarmVal": 0.7,
-            "minAlarmVal": 0.6,
-            "lowerCriticalVal": 0.57
+            "minAlarmVal": 0.55,
+            "lowerCriticalVal": 0.5225
           },
           "compute": "@/1000"
         },
@@ -2246,8 +2258,8 @@
           "thresholds": {
             "upperCriticalVal": 0.735,
             "maxAlarmVal": 0.7,
-            "minAlarmVal": 0.6,
-            "lowerCriticalVal": 0.57
+            "minAlarmVal": 0.55,
+            "lowerCriticalVal": 0.5225
           },
           "compute": "@/1000"
         },
@@ -2304,8 +2316,8 @@
           "thresholds": {
             "upperCriticalVal": 0.735,
             "maxAlarmVal": 0.7,
-            "minAlarmVal": 0.6,
-            "lowerCriticalVal": 0.57
+            "minAlarmVal": 0.55,
+            "lowerCriticalVal": 0.5225
           },
           "compute": "@/1000"
         },
@@ -2316,8 +2328,8 @@
           "thresholds": {
             "upperCriticalVal": 0.735,
             "maxAlarmVal": 0.7,
-            "minAlarmVal": 0.6,
-            "lowerCriticalVal": 0.57
+            "minAlarmVal": 0.55,
+            "lowerCriticalVal": 0.5225
           },
           "compute": "@/1000"
         },
@@ -2426,6 +2438,12 @@
           "compute": "@/1000"
         },
         {
+          "name": "SMB_U291_P3V3_OSFP_01_32_POUT",
+          "sysfsPath": "/run/devmap/sensors/SMB_VR18/power3_input",
+          "type": 0,
+          "compute": "3*@/1000000"
+        },
+        {
           "name": "SMB_U291_P3V3_OSFP_01_32_VOUT",
           "sysfsPath": "/run/devmap/sensors/SMB_VR18/in2_input",
           "type": 1,
@@ -2438,12 +2456,18 @@
           "compute": "3*@/1000"
         },
         {
+          "name": "SMB_U291_P3V3_OSFP_01_32_IOUT",
+          "sysfsPath": "/run/devmap/sensors/SMB_VR18/curr3_input",
+          "type": 2,
+          "compute": "3*@/1000"
+        },
+        {
           "name": "SMB_U291_OSFP_P3V3_01_32_TEMP",
           "sysfsPath": "/run/devmap/sensors/SMB_VR18/temp1_input",
           "type": 3,
           "thresholds": {
-            "upperCriticalVal": 115,
-            "maxAlarmVal": 110,
+            "upperCriticalVal": 125,
+            "maxAlarmVal": 120,
             "minAlarmVal": 0
           },
           "compute": "@/1000"
@@ -2453,7 +2477,7 @@
   ],
   "asicCommand": {
     "sensorName": "ASIC_TEMP_MGET_TEMP",
-    "cmd": "/usr/bin/mget_temp -d /dev/mst/mt53120_pciconf0",
+    "cmd": "/usr/bin/mget_temp -d /dev/mst/mt53124_pciconf0",
     "sensorType": 3
   },
   "powerConfig": {

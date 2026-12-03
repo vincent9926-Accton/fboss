@@ -191,14 +191,14 @@
             },
             {
               "pmUnitScopedNamePrefix": "SMB_DOM2_I2C_MASTER",
-              "deviceName": "dom1_i2c_master",
+              "deviceName": "dom2_i2c_master",
               "csrOffsetCalc": "0x4a000 + ({adapterIndex} - {startAdapterIndex})*0x100",
               "startAdapterIndex": 1,
               "numAdapters": 32
             },
             {
               "pmUnitScopedNamePrefix": "SMB_DOM2_I2C_MASTER",
-              "deviceName": "dom1_i2c_master",
+              "deviceName": "dom2_i2c_master",
               "csrOffsetCalc": "0x4c400 + ({adapterIndex} - {startAdapterIndex})*0x100",
               "startAdapterIndex": 33,
               "numAdapters": 1
@@ -750,7 +750,7 @@
               "description": "BMC power good from power sequence"
             },
             {
-              "name": "hs_48v_iout_oc_alert",
+              "name": "hs_48v_oc_alert",
               "regAddr": "0x41",
               "description": "Hotswap Output Over-Current (OC) condition"
             },
