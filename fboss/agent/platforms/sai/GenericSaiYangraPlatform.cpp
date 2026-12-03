@@ -1,10 +1,10 @@
 /*
- *  Copyright (c) 2004-present, Facebook, Inc.
- *  All rights reserved.
+ * Copyright (c) 2004-present, Facebook, Inc.
+ * All rights reserved.
  *
- *  This source code is licensed under the BSD-style license found in the
- *  LICENSE file in the root directory of this source tree. An additional grant
- *  of patent rights can be found in the PATENTS file in the same directory.
+ * This source code is licensed under the BSD-style license found in the
+ * LICENSE file in the root directory of this source tree. An additional grant
+ * of patent rights can be found in the PATENTS file in the same directory.
  *
  */
 
@@ -189,6 +189,7 @@ GenericSaiYangraPlatform::getSaiProfileVendorExtensionValues() const {
   // need per-port netdevs. Also passes WITHOUT_SX_NETDEV=1 to the
   // sxdkernel start script.
   kv_map.insert(std::make_pair("SAI_WITHOUT_SX_NETDEV", "1"));
+
   // Enable PTP-based cable length estimation for link diagnostics.
   kv_map.insert(std::make_pair("SAI_KEY_PTP_CABLE_MEASUREMENT_ENABLE", "1"));
 #endif
@@ -224,21 +225,62 @@ const std::set<sai_api_t>& GenericSaiYangraPlatform::getSupportedApiList()
 }
 
 std::string GenericSaiYangraPlatform::getHwConfig() {
-  std::string xml_filename =
-      *config()->thrift.platform()->chip().value().asic()->config();
-  std::string base_filename =
-      xml_filename.substr(0, xml_filename.find(".xml") + 4);
-  std::ifstream xml_file(base_filename);
-  std::string xml_config(
-      (std::istreambuf_iterator<char>(xml_file)),
-      std::istreambuf_iterator<char>());
-  // std::cout << "Read config from: " << xml_filename << std::endl;
-  // std::cout << "Content:" << std::endl << xml_config << std::endl;
-  if (xml_filename.find(";disable_lb_filter") != std::string::npos) {
+  // The chip config in the agent config is a thrift union (ChipConfig).
+  // Supported forms:
+  //   (a) platform.chip.asicConfig.common.config = {"nicecube.xml": "<xml>"}
+  //       The XML content is embedded in the agent config itself.
+  //   (b) platform.chip.asic.config = "<path>.xml[;disable_lb_filter]"
+  //       (legacy) a path to an XML file.
+  // Note: only the active union member may be accessed, otherwise thrift
+  // throws "bad union field access".
+  const auto& chip = config()->thrift.platform()->chip().value();
+
+  std::string xml_config;
+  // Used to look for the optional ";disable_lb_filter" flag (form (b) only).
+  std::string config_value;
+
+  if (chip.getType() == cfg::ChipConfig::Type::asicConfig) {
+    // Form (a): embedded XML
+    const auto& cfgMap = *chip.asicConfig()->common()->config();
+    auto it = cfgMap.find("nicecube.xml");
+    if (it != cfgMap.end()) {
+      xml_config = it->second;
+    } else if (!cfgMap.empty()) {
+      // Fall back to the first entry so the key name is not critical.
+      xml_config = cfgMap.begin()->second;
+    } else {
+      std::cerr << "asicConfig.common.config is empty" << std::endl;
+    }
+  } else {
+    // Form (b): legacy path-based config
+    config_value = *chip.asic()->config();
+
+    const auto first = config_value.find_first_not_of(" \t\r\n");
+    if (first != std::string::npos && config_value[first] == '<') {
+      // Inline XML content placed directly in asic.config
+      xml_config = config_value;
+    } else {
+      std::string base_filename =
+          config_value.substr(0, config_value.find(".xml") + 4);
+      std::ifstream xml_file(base_filename);
+      if (!xml_file.is_open()) {
+        std::cerr << "Failed to open asic config file: " << base_filename
+                  << std::endl;
+      }
+      xml_config.assign(
+          (std::istreambuf_iterator<char>(xml_file)),
+          std::istreambuf_iterator<char>());
+    }
+  }
+
+  if (xml_config.empty()) {
+    std::cerr << "Yangra HW config (XML) is empty" << std::endl;
+  }
+
+  if (config_value.find(";disable_lb_filter") != std::string::npos) {
     std::string keyTag = "</issu-enabled>";
     std::string newKeyTag = "<lb_filter_disable>1</lb_filter_disable>";
     int indentSpaces = 8;
-
     size_t pos = xml_config.find(keyTag);
     if (pos != std::string::npos) {
       xml_config.insert(
@@ -247,6 +289,7 @@ std::string GenericSaiYangraPlatform::getHwConfig() {
       std::cerr << "Tag " << keyTag << " not found in XML." << std::endl;
     }
   }
+
   return xml_config;
 }
 
@@ -292,6 +335,7 @@ SaiSwitchTraits::CreateAttributes GenericSaiYangraPlatform::getSwitchAttributes(
       mandatoryOnly, switchType, switchId, bootType);
   std::get<std::optional<SaiSwitchTraits::Attributes::HwInfo>>(attributes) =
       std::nullopt;
+
   // disable timeout based discards and retain only buffer discards
   std::get<std::optional<SaiSwitchTraits::Attributes::DisableSllAndHllTimeout>>(
       attributes) = true;
