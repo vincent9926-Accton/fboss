@@ -605,7 +605,7 @@ class ProdInvariantRswMhnicTest : public ProdInvariantTest {
           ensemble.getSw()->getPlatformMapping(),
           ensemble.getSw()->getPlatformSupportsAddRemovePort(),
           ports,
-          false /* isSai() */);
+          ensemble.isSai()/* isSai() */);
       useProdConfig_ = false;
       return config;
     } else {
