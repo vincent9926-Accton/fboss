@@ -596,8 +596,9 @@ class ProdInvariantRswMhnicTest : public ProdInvariantTest {
     if (checkBaseConfigPortsEmpty()) {
       std::vector<PortID> ports =
           getAllPlatformPorts(ensemble.getPlatformPorts());
-      auto switchId = getSw()->getScopeResolver()->scope(ports).switchId();
-      auto asic = getSw()->getHwAsicTable()->getHwAsic(switchId);
+      auto switchId =
+          ensemble.getSw()->getScopeResolver()->scope(ports).switchId();
+      auto asic = ensemble.getSw()->getHwAsicTable()->getHwAsic(switchId);
       auto config = utility::createProdRswMhnicConfig(
           asic,
           ensemble.getSw()->getPlatformType(),
